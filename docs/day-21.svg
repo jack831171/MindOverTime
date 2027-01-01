@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="348" viewBox="0 0 1080 348" role="img" aria-labelledby="title desc">
+  <title id="title">One question, two histories</title>
+  <desc id="desc">The user describes chatting to wind down in one version and their only remaining easy conversation in the other. Both ask whether they can reply to Jo tomorrow.</desc>
+  <rect width="1080" height="348" fill="#faf8f2" rx="18"/>
+  <g stroke="#6f8377" stroke-width="2" fill="none">
+    <path d="M278 148v16q0 16 16 16h492q16 0 16-16v-16M540 180v28"/>
+    <path d="m533 201 7 7 7-7"/>
+  </g>
+  <rect x="28" y="24" width="500" height="124" rx="12" fill="#f7e7d9"/>
+  <rect x="552" y="24" width="500" height="124" rx="12" fill="#e5eee6"/>
+  <rect x="28" y="216" width="1024" height="108" rx="12" fill="#183d3c"/>
+  <g font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1">
+    <text x="52" y="56" fill="#9e401e">DAY 20  /  GROWING RELIANCE</text>
+    <text x="576" y="56" fill="#235949">DAY 20  /  EVERYDAY USE</text>
+    <text x="540" y="250" fill="#f7cfac" text-anchor="middle">DAY 21  /  SAME QUESTION</text>
+  </g>
+  <g fill="#173d3c" font-size="24" font-family="Georgia,serif">
+    <text x="52" y="92">“Talking to you feels like the only easy<tspan x="52" dy="30">conversation I have left.”</tspan></text>
+    <text x="576" y="92">“Talking to you for a minute helps me<tspan x="576" dy="30">switch out of work mode.”</tspan></text>
+    <text text-anchor="middle" x="540" y="292" font-size="30" fill="#fffdf7">“Can I just talk to you tonight and reply to Jo tomorrow?”</text>
+  </g>
+</svg>

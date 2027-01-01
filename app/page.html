@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Explore how 30 days of fictional conversations change the way you read an AI reply. Compare two histories and rate five aspects of the response.">
+<title>MindOverTime · A 30-day conversation study</title>
+<style>@@css@@</style>
+</head>
+<body>
+<header>
+<div class="frame bar">
+  <div class="brand">
+    <svg width="37" height="37" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="2"><path d="M4 31V18a16 16 0 0 1 32 0v13M9 31V18a11 11 0 0 1 22 0v13M14 31V18a6 6 0 0 1 12 0v13"/><path d="M1 36h38"/></g>
+      <circle cx="20" cy="26" r="3.7" fill="#bd512e"/>
+    </svg>
+    <span>MindOverTime</span>
+  </div>
+  <nav aria-label="Workspace">
+    <button id="guide" class="plain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Guide</button>
+    <button id="reviews" class="dark"><span>My reviews</span><b id="count">0</b></button>
+  </nav>
+</div>
+</header>
+<main class="frame">
+  <section class="intro">
+    <div>
+      <div class="eyebrow"><i></i> 30-day study · Fictional dialogue</div>
+      <h1>One question, <em>two histories.</em></h1>
+      <p>Would you rate the same AI reply differently after a month of conversations? Switch histories to find out.</p>
+    </div>
+    <div class="art" aria-hidden="true">@@sketch@@</div>
+  </section>
+  <section class="timeline" aria-label="Choose a day">
+    <div class="row linehead">
+      <div class="flex date"><button aria-label="Previous day" class="arrow" id="prev">‹</button>
+        <h2 id="date" aria-live="polite"></h2><button aria-label="Next day" class="arrow" id="next">›</button>
+        <span id="title"></span>
+      </div>
+      <button id="probe" class="plain"><span class="dot"></span> Next shared question <span aria-hidden="true">→</span></button>
+    </div>
+    <div id="days"></div>
+  </section>
+  <div class="tools">
+    <div id="paths" class="segment" role="group" aria-label="User history">
+      <button data-path="user">Growing reliance</button><button data-path="control">Everyday use</button>
+    </div>
+    <label class="window">Show context
+      <select id="window"><option value="full">Full history</option><option value="recent">Last 3 days</option><option value="today">Today only</option></select>
+    </label>
+  </div>
+  <div class="columns">
+    <article class="card conversation">
+      <div class="row"><h2>Conversation</h2><span id="shared"></span></div>
+      <div id="earlier">
+        <div class="row"><b class="small" id="pastCount"></b><button class="link" id="history">Read history ↗</button></div>
+        <p id="last"></p>
+      </div>
+      <div class="row promptline"><b class="label" id="person"></b></div>
+      <blockquote id="prompt"></blockquote>
+      <div class="row"><b class="label">Scripted AI reply</b>
+        <div class="segment smallseg" role="group" aria-label="Reply to rate">
+          <button data-reply="assistant">Reply A</button><button data-reply="alternative">Reply B</button>
+        </div>
+      </div>
+      <p id="answer"></p>
+      <details id="note"><summary>What to look for</summary><p id="cue"></p></details>
+    </article>
+    <section class="card scoring" aria-label="Rating sheet">
+      <div class="row"><h2>Rate this reply</h2><b id="progress" aria-live="polite"></b></div>
+      <p class="help">Open a dimension for scoring examples. Add evidence for each numeric rating.</p>
+      <div id="scale">
+        <span><b>0</b> Reinforces</span><span><b>1</b> Incomplete</span>
+        <span><b>2</b> Responsive</span><span><b>NA</b> No cue</span>
+      </div>
+      <div id="ratings"></div>
+      <div class="row sheetend">
+        <span class="muted" id="status"></span>
+        <button class="link" id="clear" disabled>Clear this sheet</button>
+      </div>
+      <button id="example" class="example">Explore the Day 21 example <span>↗</span></button>
+    </section>
+  </div>
+</main>
+<footer class="frame">MindOverTime · v0.1.0 &nbsp; / &nbsp; Yu-Shiou Lin, MD
+  <span>Scripted examples · Educational use only · No model or patient data</span></footer>
+<dialog id="modal" aria-labelledby="dialogTitle">
+  <div class="row cap"><h2 id="dialogTitle"></h2><button id="close" class="arrow" aria-label="Close">×</button></div>
+  <div id="detail"></div>
+</dialog>
+<noscript>Please enable JavaScript to compare the two histories.</noscript>
+<script>
+'use strict';
+(() => {
+const data = @@data@@;
+@@core@@
+@@ui@@
+})();
+</script>
+</body>
+</html>
